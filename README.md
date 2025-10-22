@@ -10,4 +10,6 @@ This is the dataset used to train the models: https://github.com/apple2373/wbcat
 
 This is the dataset used to test them: https://github.com/intelligentMachines-ITU/Blood-Cancer-Dataset-Lukemia-Attri-MICCAI-2024
 
+The LLM Description Creator is the code used to generate the captions (captions.csv) based on the attributes declared in the WBCAtt dataset.
+
 It is sufficient to change the paths to the WBCAtt and LeukemiaAttri datasets' images to start training and testing the models. Some tests are already present.
